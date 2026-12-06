@@ -88,3 +88,9 @@ Test files are written to:
 ## Relationship to SPECTRA
 
 DeTest is a standalone skill. SPECTRA (autonomous audit agent) and DeTest share the philosophy that findings must be grounded in passing tests — but they operate independently. DeTest is downstream of pashov. SPECTRA is a full pipeline that includes its own hypothesis generation.
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE) for details.
